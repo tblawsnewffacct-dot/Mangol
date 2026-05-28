@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Bluetooth Headphones",
+    "price": 59.99,
+    "category": "Electronics",
+    "brand": "SoundMax",
+    "stock": 25,
+    "rating": 4.5,
+    "description": "High-quality wireless headphones with noise cancellation and 20-hour battery life.",
+    "image": "https://example.com/images/headphones.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Smart Fitness Watch",
+    "price": 89.99,
+    "category": "Wearables",
+    "brand": "FitPulse",
+    "stock": 15,
+    "rating": 4.7,
+    "description": "Track your heart rate, sleep, and daily activities with this waterproof smartwatch.",
+    "image": "https://example.com/images/watch.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Gaming Mechanical Keyboard",
+    "price": 74.99,
+    "category": "Accessories",
+    "brand": "KeyForce",
+    "stock": 10,
+    "rating": 4.8,
+    "description": "RGB mechanical keyboard with fast response time and customizable keys.",
+    "image": "https://example.com/images/keyboard.jpg"
+  },
+  {
+    "id": 4,
+    "name": "4K Ultra HD Monitor",
+    "price": 249.99,
+    "category": "Monitors",
+    "brand": "ViewElite",
+    "stock": 8,
+    "rating": 4.6,
+    "description": "27-inch 4K monitor with ultra-thin bezels and vibrant colors.",
+    "image": "https://example.com/images/monitor.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Portable Power Bank",
+    "price": 34.99,
+    "category": "Mobile Accessories",
+    "brand": "ChargePro",
+    "stock": 40,
+    "rating": 4.4,
+    "description": "10000mAh fast-charging power bank for phones and tablets.",
+    "image": "https://example.com/images/powerbank.jpg"
+  }
+]
